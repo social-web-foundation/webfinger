@@ -10,6 +10,12 @@ the tagged release commits.
 
 ## [Unreleased]
 
+## [0.9.4] - 2026-12-14
+
+### Changed
+
+- Update locked development dependencies: Nock, Playwright, playwright-core, cross-spawn, @mswjs/interceptors, and rettime.
+
 ## [0.9.3] - 2026-11-24
 
 ### Changed
@@ -259,7 +265,8 @@ the tagged release commits.
 - A `discover()` helper that selects host-meta or WebFinger discovery based on
   the supplied address.
 
-[Unreleased]: https://github.com/social-web-foundation/webfinger/compare/v0.9.3...HEAD
+[Unreleased]: https://github.com/social-web-foundation/webfinger/compare/v0.9.4...HEAD
+[0.9.4]: https://github.com/social-web-foundation/webfinger/compare/v0.9.3...v0.9.4
 [0.9.3]: https://github.com/social-web-foundation/webfinger/compare/v0.9.2...v0.9.3
 [0.9.2]: https://github.com/social-web-foundation/webfinger/compare/v0.9.1...v0.9.2
 [0.9.1]: https://github.com/social-web-foundation/webfinger/compare/v0.9.0...v0.9.1
